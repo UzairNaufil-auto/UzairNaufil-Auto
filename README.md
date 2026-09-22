@@ -1,16 +1,63 @@
-## Hi there 👋
+# Uzair Naufil
 
-<!--
-**UzairNaufil-auto/UzairNaufil-Auto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Automation Developer • Web Developer • Systems Builder
 
-Here are some ideas to get you started:
+I build practical software, automation workflows, and web experiences with a focus on turning ideas into working systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently building projects around AI automation, web development, and agent-based systems.
+- Learning backend development, APIs, networking, and infrastructure.
+- Interested in building systems that automate repetitive work and connect different tools together.
+- Based in Karachi, Pakistan.
+
+## What I'm Working On
+
+### AI Automation
+Building AI-powered workflows, agent systems, and automation pipelines.
+
+### Web Development
+Creating responsive and interactive web applications with modern frontend technologies.
+
+### Systems & Infrastructure
+Learning more about APIs, networking, servers, Linux, and self-hosted systems.
+
+## Featured Projects
+
+### 🏔️ Alpine Ascents
+Interactive educational mountaineering website built as an Aptech E-Project.
+
+**Stack:** HTML, CSS, JavaScript, Bootstrap 5, GSAP
+
+[View Repository](https://github.com/UzairNaufil-auto/Alpine-Ascents)
+
+### 🏥 ClinicFlow
+A clinic automation project focused on streamlining workflows through software and automation.
+
+[View Repository](https://github.com/UzairNaufil-auto/ClinicFlow)
+
+### 🌐 Uzair Naufil Portfolio
+My personal developer portfolio and project showcase.
+
+[View Repository](https://github.com/UzairNaufil-auto/Uzair-Naufil-Portfolio)
+
+## Tech Stack
+
+**Languages**
+
+HTML • CSS • JavaScript • Python
+
+**Tools & Technologies**
+
+Git • GitHub • Bootstrap • GSAP • APIs • Automation
+
+**Currently Learning**
+
+Backend Development • AI Agents • Multi-Agent Systems • Networking • Infrastructure
+
+**Connect**
+
+🌐 [Portfolio](https://uzairnaufil.netlify.app/)
+
+
+📧 [Email](uzairnaufil0@gmail.com)
