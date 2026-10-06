@@ -6,25 +6,29 @@ I build practical software, automation workflows, and web experiences with a foc
 
 ## About Me
 
-- Currently building projects around AI automation, web development, and agent-based systems.
-- Learning backend development, APIs, networking, and infrastructure.
-- Interested in building systems that automate repetitive work and connect different tools together.
-- Based in Karachi, Pakistan.
+* Currently building projects around AI automation, web development, and agent-based systems.
+* Learning backend development, APIs, networking, and infrastructure.
+* Interested in building systems that automate repetitive work and connect different tools together.
+* Based in Karachi, Pakistan.
 
 ## What I'm Working On
 
 ### AI Automation
+
 Building AI-powered workflows, agent systems, and automation pipelines.
 
 ### Web Development
+
 Creating responsive and interactive web applications with modern frontend technologies.
 
 ### Systems & Infrastructure
+
 Learning more about APIs, networking, servers, Linux, and self-hosted systems.
 
 ## Featured Projects
 
 ### 🏔️ Alpine Ascents
+
 Interactive educational mountaineering website built as an Aptech E-Project.
 
 **Stack:** HTML, CSS, JavaScript, Bootstrap 5, GSAP
@@ -32,11 +36,23 @@ Interactive educational mountaineering website built as an Aptech E-Project.
 [View Repository](https://github.com/UzairNaufil-auto/Alpine-Ascents)
 
 ### 🏥 ClinicFlow
+
 A clinic automation project focused on streamlining workflows through software and automation.
 
 [View Repository](https://github.com/UzairNaufil-auto/ClinicFlow)
 
+### 🎬 Claude + Remotion Animations
+
+An ongoing experiment exploring AI-assisted programmatic video creation using Claude and Remotion.
+
+The project investigates how AI can generate React and Remotion code to create motion graphics, animated typography, transitions, and complete video compositions through code rather than traditional timeline-based editing.
+
+**Stack:** Claude, Remotion, React, TypeScript, Node.js
+
+[View Repository](https://github.com/UzairNaufil-auto/Remotion-Project-Videos)
+
 ### 🌐 Uzair Naufil Portfolio
+
 My personal developer portfolio and project showcase.
 
 [View Repository](https://github.com/UzairNaufil-auto/Uzair-Naufil-Portfolio)
@@ -55,9 +71,8 @@ Git • GitHub • Bootstrap • GSAP • APIs • Automation
 
 Backend Development • AI Agents • Multi-Agent Systems • Networking • Infrastructure
 
-**Connect**
+## Connect
 
 🌐 [Portfolio](https://uzairnaufil.netlify.app/)
 
-
-📧 [Email](uzairnaufil0@gmail.com)
+📧 [Email](mailto:uzairnaufil0@gmail.com)
