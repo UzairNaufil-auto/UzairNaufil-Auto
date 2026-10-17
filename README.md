@@ -6,10 +6,10 @@ I build practical software, automation workflows, and web experiences with a foc
 
 ## About Me
 
-* Currently building projects around AI automation, web development, and agent-based systems.
-* Learning backend development, APIs, networking, and infrastructure.
-* Interested in building systems that automate repetitive work and connect different tools together.
-* Based in Karachi, Pakistan.
+- Currently building projects around AI automation, web development, and agent-based systems.
+- Learning backend development, APIs, networking, and infrastructure.
+- Interested in building systems that automate repetitive work and connect different tools together.
+- Based in Karachi, Pakistan.
 
 ## What I'm Working On
 
@@ -41,6 +41,14 @@ A clinic automation project focused on streamlining workflows through software a
 
 [View Repository](https://github.com/UzairNaufil-auto/ClinicFlow)
 
+### 🎓 ABC Coaching Centre Management System
+
+A coaching centre website featuring student registration, an admin dashboard for admission management, and weekly attendance tracking. Uses Supabase for database operations, authentication, and access control, with GSAP animations for an interactive user experience.
+
+**Stack:** HTML, CSS, JavaScript, Supabase, GSAP, ScrollTrigger, Lenis
+
+[View Repository](https://github.com/UzairNaufil-auto/Coaching-Center-Template)
+
 ### 🎬 Claude + Remotion Animations
 
 An ongoing experiment exploring AI-assisted programmatic video creation using Claude and Remotion.
@@ -65,7 +73,7 @@ HTML • CSS • JavaScript • Python
 
 **Tools & Technologies**
 
-Git • GitHub • Bootstrap • GSAP • APIs • Automation
+Git • GitHub • Bootstrap • GSAP • Supabase • APIs • Automation
 
 **Currently Learning**
 
