@@ -35,20 +35,6 @@ Interactive educational mountaineering website built as an Aptech E-Project.
 
 [View Repository](https://github.com/UzairNaufil-auto/Alpine-Ascents)
 
-### 🏥 ClinicFlow
-
-A clinic automation project focused on streamlining workflows through software and automation.
-
-[View Repository](https://github.com/UzairNaufil-auto/ClinicFlow)
-
-### 🎓 ABC Coaching Centre Management System
-
-A coaching centre website featuring student registration, an admin dashboard for admission management, and weekly attendance tracking. Uses Supabase for database operations, authentication, and access control, with GSAP animations for an interactive user experience.
-
-**Stack:** HTML, CSS, JavaScript, Supabase, GSAP, ScrollTrigger, Lenis
-
-[View Repository](https://github.com/UzairNaufil-auto/Coaching-Center-Template)
-
 ### 🎬 Claude + Remotion Animations
 
 An ongoing experiment exploring AI-assisted programmatic video creation using Claude and Remotion.
